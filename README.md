@@ -21,13 +21,19 @@ Two sliders in the **Setup** tab, for screens where things come out too big or t
 
 Both are saved with each career. **Back to 100%** undoes either one. The game's files are not changed.
 
+## Home screen fix (with Filiphi's Modifier)
+
+Modifier puts a Betting box under Notifications on the Home screen and gives the notifications list a fixed height.
+At a menu size under 100% the Notifications box stretches further than that list, so the list was cut off above an
+empty space. With UI Scale on, the list fills its box at any menu size (and still scrolls when there are more chats).
+
 ## Needs
 
 - [RLC Hub Addon Manager](https://github.com/Dizuyte/RLC-Hub-Addon-Manager).
 
 ## Install
 
-1. Download the latest release (`UI-Scale-v1.1.0.zip`), or this repository (green **Code** button > **Download ZIP**).
+1. Download the latest release (`UI-Scale-v1.1.1.zip`), or this repository (green **Code** button > **Download ZIP**).
 2. Close RLC Hub Addon Manager.
 3. Put the `training-scale` folder in `Documents\RLC Hub Addon Manager\addons`
    (you get `addons\training-scale` with `addon.json`, `main.js` and `ui.js`).

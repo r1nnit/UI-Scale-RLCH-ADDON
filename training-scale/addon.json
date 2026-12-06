@@ -2,7 +2,7 @@
   "id": "training-scale",
   "name": "UI Scale",
   "author": "r1nnit",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Two sliders in Setup: the size of the hub's menus, and the size of the cards Rocket League shows during training drills - for screens where they come out too big or too small.",
   "game": "0.2.0-beta.35",
   "license": "MIT",

@@ -30,6 +30,25 @@
       "</section>";
   }
 
+  // Home: Modifier's Betting box sits under Notifications, and Modifier gives the notifications list a fixed
+  // height (clamp(215px, 23vh, 260px)) while the Notifications box stretches to line up with Standings. At a menu
+  // size under 100% the box gets much taller than the list, which is cut off above empty space. Here the list
+  // fills its box instead, never shorter than Modifier's height. Only on careers with this addon (html.ts-fill).
+  (function () {
+    var st = document.createElement("style");
+    st.id = "ts-fill-style";
+    st.textContent =
+      "html.ts-fill .sc-col.pt-bet-col>.notif-card{display:flex;flex-direction:column}" +
+      "html.ts-fill .sc-col.pt-bet-col>.notif-card>.card-b{flex:1 1 auto;min-height:0;display:flex;flex-direction:column}" +
+      "html.ts-fill .sc-col.pt-bet-col>.notif-card>.card-b>.notif{flex:1 1 0;height:0;min-height:clamp(215px,23vh,260px);overflow-y:auto}";
+    (document.head || document.documentElement).appendChild(st);
+  })();
+  var origRender = render;
+  render = function () {
+    try { document.documentElement.classList.toggle("ts-fill", !!(S && S.career && on())); } catch (e) { /* keep rendering */ }
+    return origRender.apply(this, arguments);
+  };
+
   var origDoctor = doctorHtml;
   doctorHtml = function () {
     var html = origDoctor.apply(this, arguments);

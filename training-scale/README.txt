@@ -1,4 +1,4 @@
-UI Scale 1.1.0 (folder training-scale) - an RLC Hub Addon Manager addon by r1nnit
+UI Scale 1.1.1 (folder training-scale) - an RLC Hub Addon Manager addon by r1nnit
 For RL Career Hub 0.2.0-beta.35 and later - manager and player careers - MIT license
 
 Two sliders in the Setup tab, for screens where things come out too big or too small:
@@ -16,6 +16,10 @@ Training HUD size (20% to 160%)
 - Applies from the next drill you start. The cards keep their place on screen; only their size changes.
   Very small sizes can make the timer and score hard to read.
 
+Home screen fix (with Filiphi's Modifier): Modifier puts a Betting box under Notifications and gives the
+notifications list a fixed height. At a menu size under 100% the Notifications box stretches further than the
+list, which got cut off above an empty space. With UI Scale on, the list fills its box.
+
 Both are saved with each career. "Back to 100%" undoes either one. The game's files are not changed.
 
 Install
@@ -31,5 +35,6 @@ Updating from an older version
    Your sizes are saved in each career, so nothing is lost.
 
 Changes
+1.1.1 - The Home notifications list fills its box at any menu size (with Modifier's Betting box).
 1.1.0 - Menu size slider; the addon is now called UI Scale.
 1.0.1 - The training HUD slider goes down to 20%.
