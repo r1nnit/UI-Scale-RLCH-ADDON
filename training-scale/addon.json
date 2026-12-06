@@ -1,0 +1,37 @@
+{
+  "id": "training-scale",
+  "name": "UI Scale",
+  "author": "r1nnit",
+  "version": "1.1.0",
+  "description": "Two sliders in Setup: the size of the hub's menus, and the size of the cards Rocket League shows during training drills - for screens where they come out too big or too small.",
+  "game": "0.2.0-beta.35",
+  "license": "MIT",
+  "main": "main.js",
+  "ui": [
+    "ui.js"
+  ],
+  "default": false,
+  "requires": [],
+  "conflicts": [],
+  "group": null,
+  "order": 100,
+  "menu": false,
+  "careers": [
+    "manager",
+    "player"
+  ],
+  "lang": {
+    "fr": {
+      "Training HUD size": "Taille de l'interface d'entraînement",
+      "Makes the cards Rocket League shows during training drills (score, timer, squad list, choices) bigger or smaller. 100% is the game's own size, which follows your Windows display scale ({windows}).": "Agrandit ou réduit les cartes que Rocket League affiche pendant les exercices d'entraînement (score, chrono, liste de l'équipe, choix). 100 % est la taille du jeu, qui suit l'échelle d'affichage de Windows ({windows}).",
+      "Back to 100%": "Revenir à 100 %",
+      "Applies from the next drill you start.": "S'applique au prochain exercice lancé.",
+      "UI Scale": "Échelle de l'interface",
+      "Two sliders in Setup: the size of the hub's menus, and the size of the cards Rocket League shows during training drills - for screens where they come out too big or too small.": "Deux curseurs dans Réglages : la taille des menus du hub, et celle des cartes que Rocket League affiche pendant les exercices d'entraînement - pour les écrans où elles sont trop grandes ou trop petites.",
+      "Menu size": "Taille des menus",
+      "Makes everything in the hub bigger or smaller, for this career.": "Agrandit ou réduit tout le hub, pour cette carrière.",
+      "Applies when you let go of the slider.": "S'applique quand vous relâchez le curseur.",
+      "Could not save the UI size.": "Impossible d'enregistrer la taille de l'interface."
+    }
+  }
+}
