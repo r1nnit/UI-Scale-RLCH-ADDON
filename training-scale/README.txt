@@ -1,5 +1,5 @@
 UI Scale 1.1.1 (folder training-scale) - an RLC Hub Addon Manager addon by r1nnit
-For RL Career Hub 0.2.0-beta.35 and later - manager and player careers - MIT license
+For RL Career Hub 0.2.0-beta.38 - manager and player careers - MIT license
 
 Two sliders in the Setup tab, for screens where things come out too big or too small:
 

@@ -1,6 +1,6 @@
 # UI Scale — an RLC Hub Addon Manager addon
 
-By **r1nnit** · for RL Career Hub 0.2.0-beta.35 and later · manager and player careers · MIT license
+By **r1nnit** · for RL Career Hub 0.2.0-beta.38 · manager and player careers · MIT license
 
 Two sliders in the **Setup** tab, for screens where things come out too big or too small.
 
